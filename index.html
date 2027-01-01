@@ -336,7 +336,7 @@
       <div class="card">
         <div class="impl-item"><div class="impl-dot" style="background:var(--green)"></div><div class="impl-text"><b>Período forte — novembro a abril:</b> +7,2%/ano em média. Presente em mais de 90% dos mercados desenvolvidos.</div></div>
         <div class="impl-item"><div class="impl-dot" style="background:var(--red)"></div><div class="impl-text"><b>Período fraco — maio a outubro:</b> +2,1%/ano em média. Volumes mais baixos, menos catalisadores.</div></div>
-        <div class="impl-item"><div class="impl-dot" style="background:var(--navy)"></div><div class="impl-text"><b>Ciclo presidencial dos EUA — 2026 é ano midterm:</b> historicamente o mais fraco dos quatro anos do ciclo. Cautela reforçada no verão, força esperada no outono pós-eleições.</div></div>
+        <div class="impl-item"><div class="impl-dot" style="background:var(--navy)"></div><div class="impl-text"><b>Ciclo presidencial dos EUA — 2027 é o 3.º ano do ciclo (ano pré-eleitoral):</b> historicamente o mais forte dos quatro. É uma média, não uma garantia.</div></div>
         <div class="impl-item"><div class="impl-dot" style="background:var(--gold)"></div><div class="impl-text"><b>Barómetro de janeiro:</b> janeiro positivo → retorno anual médio de +17%. Janeiro negativo → retorno médio de -1,7%.</div></div>
       </div>
     </div>
@@ -358,7 +358,7 @@
   <!-- EVENTOS -->
   <section class="view" id="view-eventos">
     <div class="group">
-      <p class="group-title">Linha do tempo <span class="count">2026</span></p>
+      <p class="group-title">Linha do tempo <span class="count">2027</span></p>
       <p class="group-sub">Eventos recorrentes e eventos deste mês — Triple Witching, rebalanceamentos, reuniões de bancos centrais e resultados da carteira.</p>
       <div class="tl" id="timeline"></div>
     </div>
@@ -394,16 +394,16 @@
 const MONTHS = [
   {name:"Janeiro", short:"JAN", ret:"+1,1%", pos:"~60%", rank:"Bom", cls:"good", note:"Efeito Janeiro: as small caps tendem a subir após o tax-loss selling de dezembro."},
   {name:"Fevereiro", short:"FEV", ret:"+0,1%", pos:"~57%", rank:"Neutro", cls:"neutral", note:"Sem padrão dominante."},
-  {name:"Março", short:"MAR", ret:"+1,2%", pos:"~66%", rank:"Bom", cls:"good", note:"Início da época de resultados. Triple Witching a 20 — últimos 5 dias do trimestre com pressão vendedora institucional."},
+  {name:"Março", short:"MAR", ret:"+1,2%", pos:"~66%", rank:"Bom", cls:"good", note:"Início da época de resultados. Triple Witching a 19 — últimos 5 dias do trimestre com pressão vendedora institucional."},
   {name:"Abril", short:"ABR", ret:"+1,5%", pos:"~70%", rank:"Muito bom", cls:"strong", note:"Resultados do 1º trimestre, entusiasmo de início de ano ainda prolongado."},
   {name:"Maio", short:"MAI", ret:"+0,3%", pos:"~58%", rank:"Neutro", cls:"neutral", note:"Início do período mais fraco do ano — \u201cSell in May and go away\u201d."},
-  {name:"Junho", short:"JUN", ret:"+0,1%", pos:"~55%", rank:"Neutro", cls:"neutral", note:"Rebalanceamento de fim de semestre. Triple Witching a 18."},
+  {name:"Junho", short:"JUN", ret:"+0,1%", pos:"~55%", rank:"Neutro", cls:"neutral", note:"Rebalanceamento de fim de semestre. Triple Witching a 17."},
   {name:"Julho", short:"JUL", ret:"+1,7%", pos:"~80%", rank:"Melhor mês", cls:"strong", note:"Historicamente o melhor mês dos últimos 20 anos."},
   {name:"Agosto", short:"AGO", ret:"+0,1%", pos:"~55%", rank:"Neutro", cls:"neutral", note:"Volumes baixos; a volatilidade pode surgir com pouco aviso."},
-  {name:"Setembro", short:"SET", ret:"-0,6%", pos:"~45%", rank:"Pior mês", cls:"weak", note:"Único mês com retorno médio negativo desde 1950. Triple Witching a 18. Historicamente, uma queda aqui é oportunidade, não motivo de pânico."},
+  {name:"Setembro", short:"SET", ret:"-0,6%", pos:"~45%", rank:"Pior mês", cls:"weak", note:"Único mês com retorno médio negativo desde 1950. Triple Witching a 17. Historicamente, uma queda aqui é oportunidade, não motivo de pânico."},
   {name:"Outubro", short:"OUT", ret:"+0,9%", pos:"~60%", rank:"Bom", cls:"good", note:"\u201cBear killer\u201d — muitos mercados baixistas terminaram neste mês."},
   {name:"Novembro", short:"NOV", ret:"+1,5%", pos:"~68%", rank:"Muito bom", cls:"strong", note:"Início do período forte novembro → abril."},
-  {name:"Dezembro", short:"DEZ", ret:"+1,4%", pos:"~72%", rank:"Muito bom", cls:"strong", note:"Santa Claus Rally nos últimos dias. Triple Witching a 18. Window dressing institucional."}
+  {name:"Dezembro", short:"DEZ", ret:"+1,4%", pos:"~72%", rank:"Muito bom", cls:"strong", note:"Santa Claus Rally nos últimos dias. Triple Witching a 17. Window dressing institucional."}
 ];
 
 const EVENTS_2026 = [
@@ -415,11 +415,21 @@ const EVENTS_2026 = [
   {date:"2026-09-25", title:"Rebalanceamento fim Q3", type:"rebalance", detail:"Últimos 5 dias do trimestre. Evitar retiradas extraordinárias nesta janela."},
   {date:"2026-12-18", title:"Triple Witching", type:"event", detail:"Expiração trimestral simultânea de opções e futuros."},
   {date:"2026-12-24", title:"Santa Claus Rally", type:"seasonal", detail:"Últimos 5 dias de dezembro + primeiros 2 de janeiro — positivo em ~78% dos anos, média histórica +1,3%."},
-  {date:"2026-12-29", title:"Rebalanceamento fim Q4", type:"rebalance", detail:"Últimos 5 dias do trimestre."}
+  {date:"2026-12-29", title:"Rebalanceamento fim Q4", type:"rebalance", detail:"Últimos 5 dias do trimestre."},
+  {date:"2027-03-19", title:"Triple Witching", type:"event", detail:"Expiração trimestral simultânea de opções e futuros — volatilidade mecânica elevada."},
+  {date:"2027-03-26", title:"Rebalanceamento fim Q1", type:"rebalance", detail:"Últimos 5 dias do trimestre — pressão vendedora se as ações subiram (fundos 60/40 ajustam ao peso-alvo)."},
+  {date:"2027-06-17", title:"Triple Witching", type:"event", detail:"Expiração trimestral simultânea de opções e futuros. Antecipada para quinta-feira porque a 18 de junho a bolsa de Nova Iorque está fechada (feriado Juneteenth)."},
+  {date:"2027-06-25", title:"Rebalanceamento fim Q2", type:"rebalance", detail:"Últimos 5 dias do trimestre."},
+  {date:"2027-09-17", title:"Triple Witching", type:"event", detail:"Coincide historicamente com o mês mais fraco do ano — atenção redobrada, não é sinal para vender."},
+  {date:"2027-09-24", title:"Rebalanceamento fim Q3", type:"rebalance", detail:"Últimos 5 dias do trimestre. Evitar retiradas extraordinárias nesta janela."},
+  {date:"2027-12-17", title:"Triple Witching", type:"event", detail:"Expiração trimestral simultânea de opções e futuros."},
+  {date:"2027-12-23", title:"Santa Claus Rally", type:"seasonal", detail:"Últimos 5 dias de dezembro + primeiros 2 de janeiro — positivo em ~78% dos anos, média histórica +1,3%. Começa a 23 porque a 24 de dezembro a bolsa de Nova Iorque está fechada (feriado de Natal)."},
+  {date:"2027-12-29", title:"Rebalanceamento fim Q4", type:"rebalance", detail:"Últimos 5 dias do trimestre."}
 ];
 
 // Real vs. histórico — uma linha por mês, mais recente primeiro. Atualizar todos os meses.
 const PERFORMANCE = [
+  {year:2026, month:"Dezembro", ret:-1.08, hist:1.4, ytdReal:6.14, ytdHist:9.67},
   {year:2026, month:"Novembro", ret:-3.10, hist:1.5, ytdReal:7.29, ytdHist:8.16},
   {year:2026, month:"Outubro", ret:-0.93, hist:0.9, ytdReal:10.73, ytdHist:6.56},
   {year:2026, month:"Setembro", ret:-0.45, hist:-0.60, ytdReal:11.8, ytdHist:5.61}
@@ -428,20 +438,22 @@ const PERFORMANCE = [
 // Eventos variáveis deste mês — reescrever por completo a cada atualização mensal.
 // confirmed:false = data ainda não confirmada pela empresa/entidade, sujeita a alterar.
 const MONTHLY_EVENTS = [
-  {date:"2026-12-04", title:"Relatório de emprego (Novembro, EUA)", tag:"", detail:"Dados de criação de emprego e taxa de desemprego nos EUA relativos a novembro.", confirmed:true},
-  {date:"2026-12-08", title:"Reunião da Fed (FOMC)", tag:"", detail:"Reunião de 8 e 9 de dezembro. A decisão sobre as taxas de juro é anunciada a 9.", confirmed:true},
-  {date:"2026-12-09", title:"Broadcom (AVGO) — resultados", tag:"carteira", detail:"Resultados do 4º trimestre e do ano fiscal 2026, depois do fecho do mercado.", confirmed:true},
-  {date:"2026-12-10", title:"CPI — inflação (Novembro, EUA)", tag:"", detail:"Dados de inflação ao consumidor nos EUA relativos a novembro.", confirmed:true},
-  {date:"2026-12-10", title:"Costco (COST) — resultados", tag:"watchlist", detail:"Resultados do 1º trimestre do ano fiscal 2027, depois do fecho do mercado.", confirmed:true},
-  {date:"2026-12-16", title:"Reunião do BCE", tag:"", detail:"Reunião de 16 e 17 de dezembro. A decisão sobre as taxas de juro é anunciada a 17.", confirmed:true},
-  {date:"2026-12-17", title:"Micron (MU) — resultados", tag:"carteira", detail:"Resultados do 1º trimestre fiscal, depois do fecho do mercado.", confirmed:true}
+  {date:"2027-01-08", title:"Relatório de emprego (Dezembro, EUA)", tag:"", detail:"Dados de criação de emprego e taxa de desemprego nos EUA relativos a dezembro. Publicado às 8:30 (hora de Nova Iorque).", confirmed:true},
+  {date:"2027-01-13", title:"CPI — inflação (Dezembro, EUA)", tag:"", detail:"Dados de inflação ao consumidor nos EUA relativos a dezembro. Publicado às 8:30 (hora de Nova Iorque).", confirmed:true},
+  {date:"2027-01-21", title:"Intuitive Surgical (ISRG) — resultados", tag:"watchlist", detail:"Resultados do 4º trimestre de 2026, depois do fecho do mercado.", confirmed:true},
+  {date:"2027-01-22", title:"Procter & Gamble (PG) — resultados", tag:"watchlist", detail:"Resultados do 2º trimestre fiscal de 2027, antes da abertura do mercado. Data estimada, ainda não confirmada pela empresa.", confirmed:false},
+  {date:"2027-01-26", title:"Reunião da Fed (FOMC)", tag:"", detail:"Reunião de 26 e 27 de janeiro. A decisão sobre as taxas de juro é anunciada a 27.", confirmed:true},
+  {date:"2027-01-26", title:"Johnson & Johnson (JNJ) — resultados", tag:"watchlist", detail:"Resultados do 4º trimestre de 2026, antes da abertura do mercado (comunicado às 6:45, hora de Nova Iorque).", confirmed:true},
+  {date:"2027-01-26", title:"Roper Technologies (ROP) — resultados", tag:"watchlist", detail:"Resultados do 4º trimestre de 2026. Data estimada, ainda não confirmada pela empresa.", confirmed:false},
+  {date:"2027-01-27", title:"ASML — resultados", tag:"carteira", detail:"Resultados do 4º trimestre de 2026. Data estimada, ainda não confirmada pela empresa.", confirmed:false},
+  {date:"2027-01-27", title:"Microsoft (MSFT) — resultados", tag:"carteira", detail:"Resultados do 2º trimestre fiscal de 2027, depois do fecho do mercado. Data estimada, ainda não confirmada pela empresa.", confirmed:false}
 ];
 
 const IMPLICATIONS = [
   {c:"var(--green)", html:"<b>Entrada de capital em julho:</b> está bem calendarizada — é historicamente o melhor mês do ano."},
   {c:"var(--red)", html:"<b>Retiradas anuais:</b> evitar setembro (único mês com retorno médio negativo) e semanas de Triple Witching. Preferir janeiro, março, abril, julho, novembro ou dezembro."},
   {c:"var(--navy)", html:"<b>Sell in May:</b> com horizonte de 13 anos, sair em maio implica custos de transação, IRC adicional e risco de perder os melhores dias. Manter a carteira investida."},
-  {c:"var(--gold)", html:"<b>Setembro 2026:</b> se houver queda, não é momento para retiradas extraordinárias — é o momento para usar o IGLN como tampão, conforme o plano de investimento."},
+  {c:"var(--gold)", html:"<b>Setembro 2027:</b> se houver queda, não é momento para retiradas extraordinárias — é o momento para usar o IGLN como tampão, conforme o plano de investimento."},
   {c:"var(--green)", html:"<b>Rebalanceamento pessoal:</b> se quiseres rever a alocação, fazê-lo em outubro ou novembro — após a pressão vendedora de setembro e antes do período forte de inverno."}
 ];
 
@@ -453,7 +465,7 @@ const GLOSSARIO = [
   {term:"Santa Claus Rally", def:"Pequena subida que costuma acontecer nos últimos 5 dias do ano e nos primeiros 2 de janeiro. Associada a bónus de fim de ano reinvestidos e a otimismo de início de ano."},
   {term:"Turn-of-the-month", def:"Tendência de os últimos dias do mês e os primeiros 3-4 dias do mês seguinte terem retornos ligeiramente acima da média — por causa de salários pagos e contribuições para planos de reforma que entram no mercado nessas alturas."},
   {term:"Barómetro de janeiro", def:"Ideia de que \u201ccomo janeiro vai, assim vai o ano\u201d. Historicamente, quando janeiro é positivo, o retorno médio do ano inteiro ronda os +17%; quando é negativo, o ano tende a fechar perto de -1,7%. É um indicador estatístico, não uma garantia."},
-  {term:"Ciclo presidencial dos EUA", def:"Nos 4 anos de mandato presidencial norte-americano, o 2º ano — o \u201cano midterm\u201d, com eleições legislativas a meio do mandato — tende a ser historicamente o mais fraco da bolsa. 2026 é um ano midterm."},
+  {term:"Ciclo presidencial dos EUA", def:"Nos 4 anos de mandato presidencial norte-americano, o 3.º ano — o ano pré-eleitoral, antes das eleições presidenciais — tem sido historicamente o mais forte da bolsa. 2027 é o 3.º ano do ciclo. É uma média histórica, não uma garantia."},
   {term:"0DTE (opções que expiram no próprio dia)", def:"Opções compradas e que expiram no mesmo dia. Já representam cerca de metade de todo o volume de opções negociadas sobre o S&P 500 — o que torna quase todas as tardes de negociação um pouco mais voláteis, não só os dias de Triple Witching."}
 ];
 
@@ -521,7 +533,7 @@ if(nextEvent){
     <div class="event-countdown">${days}<span class="u">dias</span></div>
   `;
 } else {
-  document.getElementById('next-event-card').innerHTML = `<div class="event-body"><div class="event-title">Sem mais eventos em 2026</div></div>`;
+  document.getElementById('next-event-card').innerHTML = `<div class="event-body"><div class="event-title">Sem mais eventos em 2027</div></div>`;
 }
 
 // ---- Status pills ----
@@ -532,8 +544,8 @@ document.getElementById('status-pills').innerHTML = `
     <div class="pill-val">${strongPeriod ? 'Forte (nov–abr)' : 'Fraco (mai–out)'}</div>
   </div>
   <div class="pill">
-    <div class="pill-lbl">Ciclo EUA 2026</div>
-    <div class="pill-val">Ano midterm</div>
+    <div class="pill-lbl">Ciclo EUA 2027</div>
+    <div class="pill-val">Ano pré-eleitoral</div>
   </div>
 `;
 
